@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="payment_title">Payment</string>
+    <string name="contact_information">Contact Information</string>
+    <string name="contact_phone">+91 987654321</string>
+    <string name="contact_email">gmail@example.com</string>
+    <string name="item_label">Item</string>
+    <string name="discount_text">5% Discount</string>
+    <string name="item_description_placeholder">Lorem ipsum dolor sit amet consectetur.</string>
+    <string name="shipping_options">Shipping Options</string>
+    <string name="shipping_standard">Standard</string>
+    <string name="shipping_free">FREE</string>
+    <string name="shipping_express">Express</string>
+    <string name="shipping_express_cost">$1,700</string>
+    <string name="delivery_estimate">Delivered on or before Thursday, 23 April 2026</string>
+    <string name="pay_button">Pay</string>
+    <string name="shop_title">Shop</string>
+    <string name="category_clothing">Clothing</string>
+    <string name="desc_filter">Filter products</string>
+    <string name="desc_category_icon">Category icon</string>
+    <string name="success_done">Done!</string>
+    <string name="success_message">Your card has been successfully charged</string>
+    <string name="btn_go_to_shop">Go To First Page</string>
+    <string name="desc_check_icon">Success check icon</string>
+</resources>
